@@ -1,6 +1,8 @@
 Welcome to the R-script-for-converting-ppm-to-Da wiki!
 # Calculate the error in Da for a given mass and error in ppm
+```{r}
 library(ggplot2)
+
 
 ppm_to_da <- function(error_ppm, theoretical_mass) {
   error_da <- theoretical_mass / ((1 / error_ppm) * 1000000)
@@ -35,5 +37,5 @@ ggplot(mass_error,
   scale_x_continuous(breaks = seq(0, 1200, 100)) +
   theme(legend.position = c(0.08, 0.9),
         text = element_text(size = 20))
-
+```
 ![ppm_vs_Da](https://github.com/41ison/R-script-for-converting-ppm-to-Da/assets/108031197/d96a4564-ebe0-42e4-b6db-270ed2e0a5a9)
